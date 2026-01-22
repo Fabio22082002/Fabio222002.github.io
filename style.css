@@ -1,0 +1,176 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+    background: #f6f6f8;
+    color: #111;
+}
+
+header {
+    background: #001f3f;
+    color: #ffffff;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+header a:hover {
+    color: #ffa700;
+}
+
+.VIP {
+    color: #ffa700;
+}
+
+.accueil {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+button {
+    background: #ffa700;
+    color: #ffffff;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.sectapropos {
+    background: #001f3f;
+    color: #ffffff;
+    padding: 100px 20px;
+}
+
+.apropos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.apropos img {
+    width: 280px;
+    border-radius: 50%;
+    border: 3px solid #2b94fd;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #ffa700;
+}
+
+.projet {
+    padding: 100px 20px;
+}
+
+.projetcontainer {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.jeu {
+    background: #ffffff;
+    padding: 20px;
+    width: 280px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.competences {
+    background: #e0e0e0;
+    padding: 100px 20px;
+}
+
+.competences h2 {
+    color: #2b94fd;
+}
+
+.competencescontainer {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.skills-box {
+    background: #ffffff;
+    padding: 25px;
+    width: 380px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.bar {
+    background: #e0e0e0;
+    height: 8px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #2b94fd;
+}
+
+.contact {
+    background: #001f3f;
+    padding: 100px 20px;
+}
+
+.contact h2 {
+    color: #ffffff;
+}
+
+.contact-form {
+    max-width: 800px;
+    margin: auto;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.form-group label {
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #12d6c5;
+}
+
+footer {
+    background: #e0e0e0;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
